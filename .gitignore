@@ -20,7 +20,7 @@ pip-delete-this-directory.txt
 
 # === JUPYTER ===
 .ipynb_checkpoints/
-*.ipynb
+
 
 # === IDE и СИСТЕМНЫЕ ===
 .vscode/
