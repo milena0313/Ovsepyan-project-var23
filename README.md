@@ -25,7 +25,7 @@
 ---
 
 ## Структура проекта
-Ovsepyan-project-var23/
+```Ovsepyan-project-var23/
 ├── data/
 │ ├── raw/ # Исходные данные (не загружаются в Git)
 │ └── processed/ # Обработанные данные (не загружаются в Git)
@@ -35,3 +35,4 @@ Ovsepyan-project-var23/
 │ └── loader.py # Скрипт загрузки данных
 ├── .gitignore # Файл игнорирования
 └── README.md # Этот файл
+```
