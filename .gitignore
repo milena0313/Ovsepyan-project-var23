@@ -1,0 +1,36 @@
+# === ДАННЫЕ (не загружаем в Git) ===
+*.csv
+*.xlsx
+*.json
+*.db
+data/raw/*
+!data/raw/.gitkeep
+
+# === PYTHON ===
+pycache/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# === JUPYTER ===
+.ipynb_checkpoints/
+*.ipynb
+
+# === IDE и СИСТЕМНЫЕ ===
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# === ЛОГИ И ВРЕМЕННЫЕ ===
+*.log
+tmp/
+temp/
